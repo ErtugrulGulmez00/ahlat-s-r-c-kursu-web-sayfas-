@@ -356,6 +356,7 @@ ul { list-style: none; }
   font-size: .85rem; font-weight: 700; color: var(--white);
   padding: .35rem .8rem; border: 1px solid rgba(255,255,255,.25); border-radius: 999px;
 }
+.app-promo-stores { display: flex; flex-wrap: wrap; gap: .75rem; }
 .app-promo-shot { width: 100%; height: auto; align-self: end; border-radius: 12px 12px 0 0; }
 
 /* Quiz Arayüzü */
